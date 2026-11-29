@@ -2,6 +2,24 @@
 
 The 29 November 2026 pricing update applies to chat, image, and video usage. Some rates decreased and some increased. Confirm the rate before sending a new request. [Live HEX pricing](https://hexapi.io/pricing)
 
+## Abliterated rate reductions
+
+These standard rates decreased on 29 November 2026. Prices are in USD per 1 million tokens. The full current tariff is below. [HEX Telegram announcement](https://t.me/hex_api/28)
+
+| Model | Token category | Previous | Current | Reduction |
+| --- | --- | ---: | ---: | ---: |
+| GLM 5.3 Abliterated | Input | $1.00 | $0.5750 | 42.5% |
+| GLM 5.3 Abliterated | Cache read | $0.40 | $0.2346 | 41.4% |
+| GLM 5.3 Flash Abliterated | Input | $0.75 | $0.2899 | 61.3% |
+| GLM 5.3 Flash Abliterated | Output | $2.50 | $1.0320 | 58.7% |
+| GLM 5.3 Flash Abliterated | Cache read | $0.30 | $0.0744 | 75.2% |
+| DeepSeek V4 Pro Abliterated | Input | $1.00 | $0.5319 | 46.8% |
+| DeepSeek V4 Pro Abliterated | Output | $4.00 | $1.9052 | 52.4% |
+| DeepSeek V4 Pro Abliterated | Cache read | $0.10 | $0.0669 | 33.1% |
+| DeepSeek V4.1 Flash Abliterated | Input | $0.75 | $0.5319 | 29.1% |
+| DeepSeek V4.1 Flash Abliterated | Output | $3.1250 | $1.9052 | 39.0% |
+| DeepSeek V4.1 Flash Abliterated | Cache read | $0.1375 | $0.0669 | 51.4% |
+
 ## Standard text-model rates
 
 USD per 1 million tokens. The rates below are the standard public prices as of this update. Your HEX account shows the price that applies to you.

@@ -3,6 +3,7 @@
 ## 2026-11-29
 
 - Published the November [usage rate update](PRICING.md) for text, image, and video models.
+- Added a comparison of [the Abliterated rates that decreased](PRICING.md#abliterated-rate-reductions) for GLM and DeepSeek.
 
 ## 2026-11-21
 
