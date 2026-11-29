@@ -39,6 +39,8 @@ Model names belong to their respective owners.
 
 ## Image and video models
 
+See the [November pricing update](PRICING.md) for standard model rates and how to quote media operations.
+
 HEX supports image creation and editing, text-to-video, and reference-based video on supported models. To inspect the operations, inputs, and prices available to your account, send an authenticated `GET /v1/media/catalog` request.
 
 [Image guide](https://hexapi.io/ai-image-generator) · [Video guide](https://hexapi.io/ai-video-generator) · [Showroom](https://hexapi.io/app/chat?showroom=1)

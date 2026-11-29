@@ -2,6 +2,8 @@
 
 ## Check price and usage
 
+The [29 November rate update](PRICING.md) lists standard token rates and shows where to quote an image or video operation.
+
 HEX uses a pay-as-you-go USD balance. Consult [live pricing](https://hexapi.io/pricing) and your account's own rates before running a workload. Individual models have separate rates for input, output, cache reads, and cache writes where available. Your client format can report these counters differently.
 
 Use the cost estimator on the pricing page. Enter each token category once. When an API reports a total prompt count that includes cached tokens, use the usage breakdown to separate ordinary input from any tokens charged at cache rates.

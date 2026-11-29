@@ -1,5 +1,9 @@
 # Catalog changelog
 
+## 2026-11-29
+
+- Published the November [usage rate update](PRICING.md) for text, image, and video models.
+
 ## 2026-11-21
 
 - Added individual model pages, a dedicated Uncensored and Abliterated index, and GPT and Claude request guides.
