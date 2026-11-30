@@ -44,3 +44,15 @@ See the [November pricing update](PRICING.md) for standard model rates and how t
 HEX supports image creation and editing, text-to-video, and reference-based video on supported models. To inspect the operations, inputs, and prices available to your account, send an authenticated `GET /v1/media/catalog` request.
 
 [Image guide](https://hexapi.io/ai-image-generator) · [Video guide](https://hexapi.io/ai-video-generator) · [Showroom](https://hexapi.io/app/chat?showroom=1)
+
+## Abliterated model API guides
+
+Start with the exact model ID in the guide. Each repository shows how to call the model through the HEX OpenAI-compatible API and select it in OpenCode.
+
+- [GLM 5.3 Abliterated API](https://github.com/hexapi-io/glm-5.3-abliterated)
+- [Qwen 3.8 Flash Abliterated API](https://github.com/hexapi-io/qwen-3.8-flash-abliterated)
+- [GLM 5.3 Flash Abliterated API](https://github.com/hexapi-io/glm-5.3-flash-abliterated)
+- [DeepSeek V4 Pro Abliterated API](https://github.com/hexapi-io/deepseek-v4-pro-abliterated)
+- [DeepSeek V4.1 Flash Abliterated API](https://github.com/hexapi-io/deepseek-v4.1-flash-abliterated)
+
+Check the [live HEX model catalog](https://hexapi.io/models) for availability.
