@@ -1,14 +1,14 @@
 [![HEX Model Catalog · Uncensored and abliterated AI models](cover.png)](https://hexapi.io/models)
 
-# HEX Model Catalog
+# Uncensored AI API and Abliterated Model Catalog | HEX
 
-Browse every model currently available through the HEX AI API. Use the exact model ID with your HEX key, then check pricing and service status before you run a workload.
+Use the HEX uncensored AI API to call hosted GLM, DeepSeek, and Qwen Abliterated models through an OpenAI-compatible endpoint. Compare exact model IDs, token pricing, and capabilities, then make your first request with the API quickstart or connect HEX to OpenCode.
 
-[Uncensored and abliterated models](UNCENSORED-MODELS.md) · [All active models](MODEL-INDEX.md) · [Machine-readable catalog](models.json) · [Live pricing](https://hexapi.io/pricing) · [Service status](https://hexapi.io/status)
+[Abliterated model API guides](#abliterated-model-api-guides) · [Uncensored and abliterated models](UNCENSORED-MODELS.md) · [All active models](MODEL-INDEX.md) · [Machine-readable catalog](models.json) · [Live pricing](https://hexapi.io/pricing) · [Service status](https://hexapi.io/status)
 
 ## AI jailbreak, uncensored, and abliterated models
 
-Browse the [Uncensored and Abliterated lineup](UNCENSORED-MODELS.md) to compare available HEX model IDs across GLM, DeepSeek, Kimi, and Qwen. The [model variants guide](JAILBREAK-AND-MODEL-VARIANTS.md) explains **AI jailbreak**, **LLM jailbreak**, prompt injection, and why model labels describe variants with different behavior.
+Browse the [Uncensored and Abliterated lineup](UNCENSORED-MODELS.md) to compare available HEX model IDs across GLM, DeepSeek, and Qwen. The [model variants guide](JAILBREAK-AND-MODEL-VARIANTS.md) explains **AI jailbreak**, **LLM jailbreak**, prompt injection, and why model labels describe variants with different behavior.
 
 ## Start with an integration
 
@@ -18,7 +18,7 @@ Browse the [Uncensored and Abliterated lineup](UNCENSORED-MODELS.md) to compare 
 | Use GPT with Responses | [GPT models guide](GPT-GUIDE.md) |
 | Use Claude with Messages | [Claude models guide](CLAUDE-GUIDE.md) |
 | Turn a bug report into a JSON ticket | [GLM 5.3 Abliterated API guide](https://github.com/hexapi-io/glm-5.3-abliterated) |
-| Stream a release checklist in Node.js | [DeepSeek V4 Pro Uncensored API guide](https://github.com/hexapi-io/deepseek-v4-pro-uncensored) |
+| Connect DeepSeek to the API or OpenCode | [DeepSeek V4 Pro Abliterated API guide](https://github.com/hexapi-io/deepseek-v4-pro-abliterated) |
 | Work in a local project | [HEX for OpenCode Desktop](https://github.com/hexapi-io/hex-opencode-setup) |
 | Set up other coding tools | [SDK and IDE integration guides](INTEGRATIONS.md) |
 
