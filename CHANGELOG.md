@@ -2,6 +2,10 @@
 
 ## 2026-12-21
 
+- Aligned the DeepSeek entry with [Flash 1214 Abliterated](models/deepseek-v4.1-flash-abliterated.md). The previous Pro ID is a compatibility alias. The catalog now lists 19 active models, including five Abliterated variants.
+
+### Earlier update
+
 - Updated the catalog to 20 available models, including six Abliterated variants across four families.
 - Preserved historical model pages and refreshed example IDs, gateway limits and [display prices](PRICING.md).
 - Updated all HEX covers and the model index to the Ufuk identity.

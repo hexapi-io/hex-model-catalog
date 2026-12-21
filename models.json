@@ -30,12 +30,6 @@
       "variant": "Standard"
     },
     {
-      "id": "deepseek-v4-pro-abliterated",
-      "name": "DeepSeek V4 Pro Abliterated",
-      "family": "DeepSeek",
-      "variant": "Abliterated"
-    },
-    {
       "id": "deepseek-v4.1-flash",
       "name": "DeepSeek V4.1 Flash",
       "family": "DeepSeek",
@@ -43,7 +37,7 @@
     },
     {
       "id": "deepseek-v4.1-flash-abliterated",
-      "name": "DeepSeek V4.1 Flash Abliterated",
+      "name": "DeepSeek V4.1 Flash 1214 Abliterated",
       "family": "DeepSeek",
       "variant": "Abliterated"
     },
@@ -156,6 +150,12 @@
       "name": "DeepSeek V4 Pro",
       "family": "DeepSeek",
       "variant": "Standard"
+    },
+    {
+      "id": "deepseek-v4-pro-abliterated",
+      "name": "DeepSeek V4 Pro Abliterated",
+      "family": "DeepSeek",
+      "variant": "Abliterated"
     },
     {
       "id": "deepseek-v4-pro-uncensored",

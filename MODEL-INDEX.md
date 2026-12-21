@@ -1,6 +1,6 @@
 # Active HEX API models
 
-**20 models across 8 families** in this snapshot of the public HEX catalog.
+**19 models across 8 families** in this snapshot of the public HEX catalog.
 
 [Uncensored and abliterated models](UNCENSORED-MODELS.md) · [Live availability](https://hexapi.io/status) · [Live pricing](https://hexapi.io/pricing) · [JSON list](models.json)
 
@@ -22,9 +22,8 @@
 
 | Model page | API model ID | Variant |
 | --- | --- | --- |
-| [DeepSeek V4 Pro Abliterated](models/deepseek-v4-pro-abliterated.md) | `deepseek-v4-pro-abliterated` | Abliterated |
 | [DeepSeek V4.1 Flash](models/deepseek-v4.1-flash.md) | `deepseek-v4.1-flash` | Standard |
-| [DeepSeek V4.1 Flash Abliterated](models/deepseek-v4.1-flash-abliterated.md) | `deepseek-v4.1-flash-abliterated` | Abliterated |
+| [DeepSeek V4.1 Flash 1214 Abliterated](models/deepseek-v4.1-flash-abliterated.md) | `deepseek-v4.1-flash-abliterated` | Abliterated |
 | [DeepSeek v4.1 Flash Eco](models/deepseek-v4.1-flash-eco.md) | `deepseek-v4.1-flash-eco` | Standard |
 
 ## GLM
@@ -77,6 +76,7 @@ These IDs had a previous page in the catalog.
 | [Claude Opus 5](models/claude-opus-5.md) | `claude-opus-5` | Standard |
 | [Claude Sonnet 5](models/claude-sonnet-5.md) | `claude-sonnet-5` | Standard |
 | [DeepSeek V4 Pro](models/deepseek-v4-pro.md) | `deepseek-v4-pro` | Standard |
+| [DeepSeek V4 Pro Abliterated](models/deepseek-v4-pro-abliterated.md) | `deepseek-v4-pro-abliterated` | Abliterated |
 | [DeepSeek V4 Pro Uncensored](models/deepseek-v4-pro-uncensored.md) | `deepseek-v4-pro-uncensored` | Uncensored |
 | [DeepSeek V4.1 Flash 1017](models/deepseek-v4.1-flash-1017.md) | `deepseek-v4.1-flash-1017` | Standard |
 | [DeepSeek V4.1 Flash 1017 Abliterated](models/deepseek-v4.1-flash-1017-abliterated.md) | `deepseek-v4.1-flash-1017-abliterated` | Abliterated |

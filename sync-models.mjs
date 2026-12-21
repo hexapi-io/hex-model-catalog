@@ -18,8 +18,7 @@ const formatLabels = {
 
 const integrationGuides = {
   "glm-5.3-abliterated": ["GLM implementation guide", "https://github.com/hexapi-io/glm-5.3-abliterated"],
-  "deepseek-v4-pro-abliterated": ["DeepSeek V4 Pro Abliterated guide", "https://github.com/hexapi-io/deepseek-v4-pro-abliterated"],
-  "deepseek-v4.1-flash-abliterated": ["DeepSeek V4.1 Flash Abliterated guide", "https://github.com/hexapi-io/deepseek-v4.1-flash-abliterated"],
+  "deepseek-v4.1-flash-abliterated": ["DeepSeek V4.1 Flash 1214 Abliterated guide", "https://github.com/hexapi-io/deepseek-v4.1-flash-abliterated"],
   "glm-5.3-flash-abliterated": ["GLM 5.3 Flash Abliterated guide", "https://github.com/hexapi-io/glm-5.3-flash-abliterated"],
 };
 
@@ -125,7 +124,9 @@ function modelPage(model, capabilities, available) {
     "| Catalog availability | " + (available ? "Active in this snapshot" : "Archived") + " |",
     "",
   ];
-  if (!available) {
+  if (!available && model.id === "deepseek-v4-pro-abliterated") {
+    lines.push("This legacy ID routes to [DeepSeek V4.1 Flash 1214 Abliterated](deepseek-v4.1-flash-abliterated.md). Use " + tick + "deepseek-v4.1-flash-abliterated" + tick + " in new configurations.", "");
+  } else if (!available) {
     lines.push("This ID was previously listed on HEX. Check the [active model index](../MODEL-INDEX.md) for current options.", "");
   } else if (capabilities) {
     lines.push("## First request", "", "HEX workspace format: **" + formatLabels[capabilities.format] + "**.", "",

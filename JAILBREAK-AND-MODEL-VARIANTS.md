@@ -17,4 +17,4 @@ The ID selects a specific variant. For example, `glm-5.3` and `glm-5.3-abliterat
 
 Start with your own harmless tasks, such as drafting release checks, summarizing public documentation, or turning a fictional bug report into a ticket. Record output format, completion status, elapsed time, and usage. For applications that read external content, validate outputs against your application's rules and keep permissions on the application side.
 
-[Run a repeatable evaluation](MODEL-EVALUATION.md) · [GLM 5.3 Abliterated](https://github.com/hexapi-io/glm-5.3-abliterated) · [DeepSeek V4 Pro Abliterated](https://github.com/hexapi-io/deepseek-v4-pro-uncensored)
+[Run a repeatable evaluation](MODEL-EVALUATION.md) · [GLM 5.3 Abliterated](https://github.com/hexapi-io/glm-5.3-abliterated) · [DeepSeek V4.1 Flash 1214 Abliterated](https://github.com/hexapi-io/deepseek-v4-pro-uncensored)

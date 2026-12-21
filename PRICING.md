@@ -5,8 +5,7 @@ Snapshot from the [public catalog](https://hexapi.io/api/models) on 21 December 
 | Model | Input | Output | Cache read | Cache write |
 | --- | ---: | ---: | ---: | ---: |
 | [GLM 5.3 Abliterated](models/glm-5.3-abliterated.md) | $0.58 | $2.10 | $0.23 | $0.58 |
-| [DeepSeek V4 Pro Abliterated](models/deepseek-v4-pro-abliterated.md) | $0.53 | $1.91 | $0.07 | $0.53 |
-| [DeepSeek V4.1 Flash Abliterated](models/deepseek-v4.1-flash-abliterated.md) | $0.53 | $1.91 | $0.07 | $0.53 |
+| [DeepSeek V4.1 Flash 1214 Abliterated](models/deepseek-v4.1-flash-abliterated.md) | $0.53 | $1.91 | $0.07 | $0.53 |
 | [GLM 5.3 Flash Abliterated](models/glm-5.3-flash-abliterated.md) | $0.29 | $1.03 | $0.07 | $0.29 |
 | [Kimi K3.1 Pro Abliterated](models/kimi-k3.1-pro-abliterated.md) | $3.56 | $7.00 | $0.39 | $3.56 |
 | [Qwen 4 35B Abliterated](models/qwen4-35b-abliterated.md) | $0.09 | $0.57 | &lt;$0.01 | $0.09 |

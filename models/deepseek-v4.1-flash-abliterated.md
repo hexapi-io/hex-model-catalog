@@ -1,4 +1,4 @@
-# DeepSeek V4.1 Flash Abliterated API on HEX
+# DeepSeek V4.1 Flash 1214 Abliterated API on HEX
 
 | Setting | Value |
 | --- | --- |
@@ -33,6 +33,6 @@ HEX gateway limits: **1,000,000 context tokens**, up to **8,192 output tokens** 
 
 See the [uncensored and abliterated index](../UNCENSORED-MODELS.md) for related IDs and the [AI jailbreak terminology guide](../JAILBREAK-AND-MODEL-VARIANTS.md) for definitions.
 
-[DeepSeek V4.1 Flash Abliterated guide](https://github.com/hexapi-io/deepseek-v4.1-flash-abliterated)
+[DeepSeek V4.1 Flash 1214 Abliterated guide](https://github.com/hexapi-io/deepseek-v4.1-flash-abliterated)
 
 [Live pricing](https://hexapi.io/pricing) · [Service status](https://hexapi.io/status) · [API reference](https://hexapi.io/docs) · [All HEX models](../MODEL-INDEX.md)

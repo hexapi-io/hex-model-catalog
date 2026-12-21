@@ -18,7 +18,7 @@ Browse the [Uncensored and Abliterated lineup](UNCENSORED-MODELS.md) to compare 
 | Use GPT with Responses | [GPT models guide](GPT-GUIDE.md) |
 | Use Claude with Messages | [Claude models guide](CLAUDE-GUIDE.md) |
 | Turn a bug report into a JSON ticket | [GLM 5.3 Abliterated API guide](https://github.com/hexapi-io/glm-5.3-abliterated) |
-| Connect DeepSeek to the API or OpenCode | [DeepSeek V4 Pro Abliterated API guide](https://github.com/hexapi-io/deepseek-v4-pro-abliterated) |
+| Connect DeepSeek to the API or OpenCode | [DeepSeek V4.1 Flash 1214 Abliterated API guide](https://github.com/hexapi-io/deepseek-v4.1-flash-abliterated) |
 | Work in a local project | [HEX for OpenCode Desktop](https://github.com/hexapi-io/hex-opencode-setup) |
 | Set up other coding tools | [SDK and IDE integration guides](INTEGRATIONS.md) |
 
@@ -48,8 +48,7 @@ HEX supports image creation and editing, text-to-video, and reference-based vide
 ## Abliterated model API guides
 
 - [GLM 5.3 Abliterated](https://github.com/hexapi-io/glm-5.3-abliterated)
-- [DeepSeek V4 Pro Abliterated](https://github.com/hexapi-io/deepseek-v4-pro-abliterated)
-- [DeepSeek V4.1 Flash Abliterated](https://github.com/hexapi-io/deepseek-v4.1-flash-abliterated)
+- [DeepSeek V4.1 Flash 1214 Abliterated](https://github.com/hexapi-io/deepseek-v4.1-flash-abliterated)
 - [GLM 5.3 Flash Abliterated](https://github.com/hexapi-io/glm-5.3-flash-abliterated)
 - [Kimi K3.1 Pro Abliterated](https://github.com/hexapi-io/hex-model-catalog/blob/main/models/kimi-k3.1-pro-abliterated.md)
 - [Qwen 4 35B Abliterated](https://github.com/hexapi-io/hex-model-catalog/blob/main/models/qwen4-35b-abliterated.md)
