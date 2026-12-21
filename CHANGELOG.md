@@ -1,5 +1,9 @@
 # Catalog changelog
 
+## 2026-12-22
+
+- Updated the [input and output prices](PRICING.md) for all 19 active text models. Cache read and write rates are unchanged.
+
 ## 2026-12-21
 
 - Aligned the DeepSeek entry with [Flash 1214 Abliterated](models/deepseek-v4.1-flash-abliterated.md). The previous Pro ID is a compatibility alias. The catalog now lists 19 active models, including five Abliterated variants.
