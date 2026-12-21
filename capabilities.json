@@ -19,7 +19,7 @@
     "format": "messages",
     "vision": true,
     "tools": true,
-    "reasoning": false,
+    "reasoning": true,
     "context": 1000000,
     "output": 64000
   },
@@ -35,7 +35,7 @@
     "format": "messages",
     "vision": true,
     "tools": true,
-    "reasoning": false,
+    "reasoning": true,
     "context": 1000000,
     "output": 128000
   },
@@ -51,7 +51,7 @@
     "format": "messages",
     "vision": true,
     "tools": true,
-    "reasoning": false,
+    "reasoning": true,
     "context": 1000000,
     "output": 64000
   },
@@ -67,7 +67,6 @@
     "format": "chat",
     "vision": true,
     "tools": true,
-    "reasoning": false,
     "context": 1000000,
     "output": 8192
   },
@@ -119,11 +118,27 @@
     "context": 1000000,
     "output": 8192
   },
+  "deepseek-v4.1-flash-eco": {
+    "format": "chat",
+    "vision": true,
+    "tools": true,
+    "reasoning": false,
+    "context": 1000000,
+    "output": 8192
+  },
   "deepseek-v4.1-flash-uncensored": {
     "format": "chat",
     "vision": true,
     "tools": true,
     "reasoning": false,
+    "context": 1000000,
+    "output": 8192
+  },
+  "ergo-1.0": {
+    "format": "chat",
+    "vision": false,
+    "tools": false,
+    "reasoning": true,
     "context": 1000000,
     "output": 8192
   },
@@ -179,7 +194,6 @@
     "format": "chat",
     "vision": true,
     "tools": true,
-    "reasoning": false,
     "context": 1000000,
     "output": 8192
   },
@@ -198,6 +212,13 @@
     "reasoning": true,
     "context": 1000000,
     "output": 65536
+  },
+  "glm-5.4": {
+    "format": "chat",
+    "vision": true,
+    "tools": true,
+    "context": 1000000,
+    "output": 8192
   },
   "gpt-5.6-sol": {
     "format": "responses",
@@ -232,7 +253,10 @@
     "output": 128000
   },
   "gpt-6.1-terra": {
-    "format": "responses"
+    "format": "responses",
+    "vision": false,
+    "context": 65536,
+    "output": 8192
   },
   "gpt-6.2-astra": {
     "format": "responses",
@@ -249,6 +273,14 @@
     "reasoning": true,
     "context": 1000000,
     "output": 128000
+  },
+  "gpt-6.3-astra": {
+    "format": "responses",
+    "vision": true,
+    "tools": true,
+    "reasoning": false,
+    "context": 1000000,
+    "output": 8192
   },
   "grok-4.5": {
     "format": "chat",
@@ -282,6 +314,13 @@
     "context": 1000000,
     "output": 32000
   },
+  "kimi-k3.1-pro-abliterated": {
+    "format": "chat",
+    "vision": true,
+    "tools": true,
+    "context": 1000000,
+    "output": 8192
+  },
   "kimi-k3.1-pro-uncensored": {
     "format": "chat",
     "vision": false,
@@ -304,6 +343,14 @@
     "tools": true,
     "reasoning": false,
     "context": 1000000,
+    "output": 8192
+  },
+  "qwen4-35b-abliterated": {
+    "format": "chat",
+    "vision": true,
+    "tools": true,
+    "reasoning": true,
+    "context": 262000,
     "output": 8192
   },
   "qwen4-max": {

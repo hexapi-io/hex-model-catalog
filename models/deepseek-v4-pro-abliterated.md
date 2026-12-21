@@ -23,7 +23,6 @@ node request-example.mjs deepseek-v4-pro-abliterated
 | --- | --- |
 | Image input | Supported |
 | Function tools | Supported |
-| Adjustable reasoning | Not enabled in this configuration |
 
 Verify settings for your client and API format before using them.
 
@@ -32,5 +31,7 @@ HEX gateway limits: **1,000,000 context tokens**, up to **8,192 output tokens** 
 ## Model variant
 
 See the [uncensored and abliterated index](../UNCENSORED-MODELS.md) for related IDs and the [AI jailbreak terminology guide](../JAILBREAK-AND-MODEL-VARIANTS.md) for definitions.
+
+[DeepSeek V4 Pro Abliterated guide](https://github.com/hexapi-io/deepseek-v4-pro-abliterated)
 
 [Live pricing](https://hexapi.io/pricing) · [Service status](https://hexapi.io/status) · [API reference](https://hexapi.io/docs) · [All HEX models](../MODEL-INDEX.md)

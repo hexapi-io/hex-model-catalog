@@ -2,13 +2,13 @@
 
 # Uncensored AI API and Abliterated Model Catalog | HEX
 
-Use the HEX uncensored AI API to call hosted GLM, DeepSeek, and Qwen Abliterated models through an OpenAI-compatible endpoint. Compare exact model IDs, token pricing, and capabilities, then make your first request with the API quickstart or connect HEX to OpenCode.
+Use the HEX uncensored AI API to call hosted GLM, DeepSeek, Kimi, and Qwen Abliterated models through an OpenAI-compatible endpoint. Compare exact model IDs, token pricing, and capabilities, then make your first request with the API quickstart or connect HEX to OpenCode.
 
 [Abliterated model API guides](#abliterated-model-api-guides) · [Uncensored and abliterated models](UNCENSORED-MODELS.md) · [All active models](MODEL-INDEX.md) · [Machine-readable catalog](models.json) · [Live pricing](https://hexapi.io/pricing) · [Service status](https://hexapi.io/status)
 
 ## AI jailbreak, uncensored, and abliterated models
 
-Browse the [Uncensored and Abliterated lineup](UNCENSORED-MODELS.md) to compare available HEX model IDs across GLM, DeepSeek, and Qwen. The [model variants guide](JAILBREAK-AND-MODEL-VARIANTS.md) explains **AI jailbreak**, **LLM jailbreak**, prompt injection, and why model labels describe variants with different behavior.
+Browse the [Uncensored and Abliterated lineup](UNCENSORED-MODELS.md) to compare available HEX model IDs across GLM, DeepSeek, Kimi, and Qwen. The [model variants guide](JAILBREAK-AND-MODEL-VARIANTS.md) explains **AI jailbreak**, **LLM jailbreak**, prompt injection, and why model labels describe variants with different behavior.
 
 ## Start with an integration
 
@@ -39,7 +39,7 @@ Model names belong to their respective owners.
 
 ## Image and video models
 
-See the [November pricing update](PRICING.md) for standard model rates and how to quote media operations.
+See the [December pricing snapshot](PRICING.md) for standard model rates and how to quote media operations.
 
 HEX supports image creation and editing, text-to-video, and reference-based video on supported models. To inspect the operations, inputs, and prices available to your account, send an authenticated `GET /v1/media/catalog` request.
 
@@ -47,12 +47,11 @@ HEX supports image creation and editing, text-to-video, and reference-based vide
 
 ## Abliterated model API guides
 
-Start with the exact model ID in the guide. Each repository shows how to call the model through the HEX OpenAI-compatible API and select it in OpenCode.
+- [GLM 5.3 Abliterated](https://github.com/hexapi-io/glm-5.3-abliterated)
+- [DeepSeek V4 Pro Abliterated](https://github.com/hexapi-io/deepseek-v4-pro-abliterated)
+- [DeepSeek V4.1 Flash Abliterated](https://github.com/hexapi-io/deepseek-v4.1-flash-abliterated)
+- [GLM 5.3 Flash Abliterated](https://github.com/hexapi-io/glm-5.3-flash-abliterated)
+- [Kimi K3.1 Pro Abliterated](https://github.com/hexapi-io/hex-model-catalog/blob/main/models/kimi-k3.1-pro-abliterated.md)
+- [Qwen 4 35B Abliterated](https://github.com/hexapi-io/hex-model-catalog/blob/main/models/qwen4-35b-abliterated.md)
 
-- [GLM 5.3 Abliterated API](https://github.com/hexapi-io/glm-5.3-abliterated)
-- [Qwen 3.8 Flash Abliterated API](https://github.com/hexapi-io/qwen-3.8-flash-abliterated)
-- [GLM 5.3 Flash Abliterated API](https://github.com/hexapi-io/glm-5.3-flash-abliterated)
-- [DeepSeek V4 Pro Abliterated API](https://github.com/hexapi-io/deepseek-v4-pro-abliterated)
-- [DeepSeek V4.1 Flash Abliterated API](https://github.com/hexapi-io/deepseek-v4.1-flash-abliterated)
-
-Check the [live HEX model catalog](https://hexapi.io/models) for availability.
+[Live HEX model catalog](https://hexapi.io/models) · [Gateway limits](https://api.hexapi.io/v1/setup/model-limits.json)

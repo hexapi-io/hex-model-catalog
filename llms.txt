@@ -1,6 +1,6 @@
 # HEX API
 
-> Hosted AI model APIs for developers, including named Uncensored and Abliterated variants.
+> Hosted AI model APIs for developers, including GLM, DeepSeek, Kimi and Qwen Abliterated models.
 
 ## Model discovery
 - [Live HEX model catalog](https://hexapi.io/models)
@@ -16,3 +16,11 @@
 - [OpenCode Desktop setup](https://hexapi.io/setup/opencode)
 - [Live pricing](https://hexapi.io/pricing)
 - [Service status](https://hexapi.io/status)
+
+## Abliterated models
+- [GLM 5.3 Abliterated](https://github.com/hexapi-io/glm-5.3-abliterated)
+- [DeepSeek V4 Pro Abliterated](https://github.com/hexapi-io/deepseek-v4-pro-abliterated)
+- [DeepSeek V4.1 Flash Abliterated](https://github.com/hexapi-io/deepseek-v4.1-flash-abliterated)
+- [GLM 5.3 Flash Abliterated](https://github.com/hexapi-io/glm-5.3-flash-abliterated)
+- [Kimi K3.1 Pro Abliterated](https://github.com/hexapi-io/hex-model-catalog/blob/main/models/kimi-k3.1-pro-abliterated.md)
+- [Qwen 4 35B Abliterated](https://github.com/hexapi-io/hex-model-catalog/blob/main/models/qwen4-35b-abliterated.md)

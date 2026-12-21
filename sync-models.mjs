@@ -18,7 +18,9 @@ const formatLabels = {
 
 const integrationGuides = {
   "glm-5.3-abliterated": ["GLM implementation guide", "https://github.com/hexapi-io/glm-5.3-abliterated"],
-  "deepseek-v4-pro-uncensored": ["DeepSeek streaming guide", "https://github.com/hexapi-io/deepseek-v4-pro-uncensored"],
+  "deepseek-v4-pro-abliterated": ["DeepSeek V4 Pro Abliterated guide", "https://github.com/hexapi-io/deepseek-v4-pro-abliterated"],
+  "deepseek-v4.1-flash-abliterated": ["DeepSeek V4.1 Flash Abliterated guide", "https://github.com/hexapi-io/deepseek-v4.1-flash-abliterated"],
+  "glm-5.3-flash-abliterated": ["GLM 5.3 Flash Abliterated guide", "https://github.com/hexapi-io/glm-5.3-flash-abliterated"],
 };
 
 function normalizeModel(model) {
@@ -80,7 +82,7 @@ export function buildSnapshot(rows, previous) {
   for (const row of rows) {
     const model = normalizeModel(row);
     if (indexed.has(model.id)) throw new Error("HEX catalog returned a duplicate model ID.");
-    indexed.set(model.id, { model, available: row.available });
+    indexed.set(model.id, { model, available: row.available && row.enabled !== false && (row.status === undefined || row.status === "up") });
   }
   const models = [...indexed.values()].filter(row => row.available).map(row => row.model).sort(byFamilyAndId);
   if (!models.length) throw new Error("HEX catalog returned no available models.");
@@ -175,8 +177,8 @@ export function renderFiles(snapshot, capabilities) {
   const variants = [
     "# Uncensored and abliterated AI models on HEX", "",
     "Use an exact model ID with the HEX API. Model availability, features, and behavior can vary by variant.", "",
-    "## Abliterated models", "", table(abliterated), "",
-    "## Uncensored models", "", table(uncensored), "",
+    ...(abliterated.length ? ["## Abliterated models", "", table(abliterated), ""] : []),
+    ...(uncensored.length ? ["## Uncensored models", "", table(uncensored), ""] : []),
     "[AI jailbreak and variant terminology](JAILBREAK-AND-MODEL-VARIANTS.md) · [All active models](MODEL-INDEX.md) · [Live pricing](https://hexapi.io/pricing)", "",
   ];
   const files = new Map([

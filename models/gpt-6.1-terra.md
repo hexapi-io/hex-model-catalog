@@ -17,6 +17,16 @@ Set `HEX_API_KEY` in your terminal and run this command from the repository root
 node request-example.mjs gpt-6.1-terra
 ~~~
 
+## Capabilities in HEX workspace
+
+| Feature | Support |
+| --- | --- |
+| Image input | Not enabled in this configuration |
+
+Verify settings for your client and API format before using them.
+
+HEX gateway limits: **65,536 context tokens**, up to **8,192 output tokens** per request. Client or provider settings can impose lower limits.
+
 [GPT Responses guide](../GPT-GUIDE.md)
 
 [Live pricing](https://hexapi.io/pricing) · [Service status](https://hexapi.io/status) · [API reference](https://hexapi.io/docs) · [All HEX models](../MODEL-INDEX.md)

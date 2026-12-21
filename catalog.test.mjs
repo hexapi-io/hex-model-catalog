@@ -116,3 +116,8 @@ test("published model pages, reviewed formats, and relative guide links agree", 
     }
   }
 });
+
+test("disabled and unavailable IDs stay out of the active list", () => {
+  const snapshot = buildSnapshot([sample, { ...sample, id: "paused", enabled: false }, { ...sample, id: "offline", status: "down" }]);
+  assert.deepEqual(snapshot.models.map(x => x.id), [sample.id]);
+});

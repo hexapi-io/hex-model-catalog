@@ -23,7 +23,7 @@ node request-example.mjs claude-sonnet-5-5
 | --- | --- |
 | Image input | Supported |
 | Function tools | Supported |
-| Adjustable reasoning | Not enabled in this configuration |
+| Adjustable reasoning | Supported |
 
 Verify settings for your client and API format before using them.
 

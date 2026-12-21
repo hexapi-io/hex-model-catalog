@@ -1,9 +1,15 @@
 # Catalog changelog
 
+## 2026-12-21
+
+- Updated the catalog to 20 available models, including six Abliterated variants across four families.
+- Preserved historical model pages and refreshed example IDs, gateway limits and [display prices](PRICING.md).
+- Updated all HEX covers and the model index to the Ufuk identity.
+
 ## 2026-11-29
 
 - Published the November [usage rate update](PRICING.md) for text, image, and video models.
-- Added a comparison of [the Abliterated rates that decreased](PRICING.md#abliterated-rate-reductions) for GLM and DeepSeek.
+- Added a comparison of the Abliterated rates that decreased for GLM and DeepSeek.
 
 ## 2026-11-21
 

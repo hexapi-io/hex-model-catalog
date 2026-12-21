@@ -1,55 +1,29 @@
-# HEX published usage rates
+# HEX usage rates
 
-The 29 November 2026 pricing update applies to chat, image, and video usage. Some rates decreased and some increased. Confirm the rate before sending a new request. [Live HEX pricing](https://hexapi.io/pricing)
-
-## Abliterated rate reductions
-
-These standard rates decreased on 29 November 2026. Prices are in USD per 1 million tokens. The full current tariff is below. [HEX Telegram announcement](https://t.me/hex_api/28)
-
-| Model | Token category | Previous | Current | Reduction |
-| --- | --- | ---: | ---: | ---: |
-| GLM 5.3 Abliterated | Input | $1.00 | $0.5750 | 42.5% |
-| GLM 5.3 Abliterated | Cache read | $0.40 | $0.2346 | 41.4% |
-| GLM 5.3 Flash Abliterated | Input | $0.75 | $0.2899 | 61.3% |
-| GLM 5.3 Flash Abliterated | Output | $2.50 | $1.0320 | 58.7% |
-| GLM 5.3 Flash Abliterated | Cache read | $0.30 | $0.0744 | 75.2% |
-| DeepSeek V4 Pro Abliterated | Input | $1.00 | $0.5319 | 46.8% |
-| DeepSeek V4 Pro Abliterated | Output | $4.00 | $1.9052 | 52.4% |
-| DeepSeek V4 Pro Abliterated | Cache read | $0.10 | $0.0669 | 33.1% |
-| DeepSeek V4.1 Flash Abliterated | Input | $0.75 | $0.5319 | 29.1% |
-| DeepSeek V4.1 Flash Abliterated | Output | $3.1250 | $1.9052 | 39.0% |
-| DeepSeek V4.1 Flash Abliterated | Cache read | $0.1375 | $0.0669 | 51.4% |
-
-## Standard text-model rates
-
-USD per 1 million tokens. The rates below are the standard public prices as of this update. Your HEX account shows the price that applies to you.
+Snapshot from the [public catalog](https://hexapi.io/api/models) on 21 December 2026. The table shows USD per million tokens, rounded to two decimal places for display. Check [live prices](https://hexapi.io/pricing) before sending a request.
 
 | Model | Input | Output | Cache read | Cache write |
 | --- | ---: | ---: | ---: | ---: |
-| Claude Fable 5.1 | $7.2453 | $36.2266 | $0.3176 | $7.2453 |
-| Claude Fable 5.2 | $5.9238 | $29.6192 | $0.2468 | $5.9238 |
-| Claude Haiku 5.5 | $0.3658 | $1.8074 | $0.0381 | $0.3658 |
-| Claude Opus 5.5 | $2.9998 | $9.7346 | $0.5183 | $2.9998 |
-| Claude Sonnet 5 | $1.4656 | $7.328 | $0.283 | $1.4656 |
-| Claude Sonnet 5.5 | $1.4724 | $7.3619 | $0.2155 | $1.4724 |
-| DeepSeek V4 Pro | $0.8061 | $2.4183 | $0.1633 | $0.8061 |
-| DeepSeek V4 Pro Abliterated | $0.5319 | $1.9052 | $0.0669 | $0.5319 |
-| DeepSeek V4.1 Flash | $0.2429 | $0.6167 | $0.0199 | $0.2429 |
-| DeepSeek V4.1 Flash Abliterated | $0.5319 | $1.9052 | $0.0669 | $0.5319 |
-| GLM 5.3 | $1.009 | $3.1711 | $0.1874 | $1.009 |
-| GLM 5.3 Abliterated | $0.575 | $2.1003 | $0.2346 | $0.575 |
-| GLM 5.3 Flash | $0.076 | $0.2483 | $0.0256 | $0.076 |
-| GLM 5.3 Flash Abliterated | $0.2899 | $1.032 | $0.0744 | $0.2899 |
-| GPT-5.6 Sol | $1.3981 | $9.6168 | $0.3991 | $1.3981 |
-| GPT-5.6 Terra | $0.7241 | $4.3443 | $0.2089 | $0.7241 |
-| GPT-6 Astra | $3.4657 | $14.5997 | $0.483 | $3.4657 |
-| GPT-6.1 Sol | $0.4844 | $2.2172 | $0.0358 | $0.4844 |
-| GPT-6.1 Terra | $0.4953 | $2.4764 | $0.0917 | $0.4953 |
-| GPT-6.2 Astra | $3.9893 | $19.9467 | $0.4356 | $3.9893 |
-| GPT-6.2 Sol | $0.9973 | $4.9867 | $0.0748 | $0.9973 |
-| Grok 4.7 | $0.4223 | $0.8985 | $0.1704 | $0.4223 |
-| Kimi K3.1 Pro | $2.4828 | $11.841 | $0.4404 | $2.4828 |
-| Qwen 3.8 Max | $1.4491 | $4.3472 | $0.1811 | $1.4491 |
+| [GLM 5.3 Abliterated](models/glm-5.3-abliterated.md) | $0.58 | $2.10 | $0.23 | $0.58 |
+| [DeepSeek V4 Pro Abliterated](models/deepseek-v4-pro-abliterated.md) | $0.53 | $1.91 | $0.07 | $0.53 |
+| [DeepSeek V4.1 Flash Abliterated](models/deepseek-v4.1-flash-abliterated.md) | $0.53 | $1.91 | $0.07 | $0.53 |
+| [GLM 5.3 Flash Abliterated](models/glm-5.3-flash-abliterated.md) | $0.29 | $1.03 | $0.07 | $0.29 |
+| [Kimi K3.1 Pro Abliterated](models/kimi-k3.1-pro-abliterated.md) | $3.56 | $7.00 | $0.39 | $3.56 |
+| [Qwen 4 35B Abliterated](models/qwen4-35b-abliterated.md) | $0.09 | $0.57 | &lt;$0.01 | $0.09 |
+| [Amazon Ergo-1.0](models/ergo-1.0.md) | $0.34 | $0.61 | $0.02 | $0.34 |
+| [Claude Haiku 5.5](models/claude-haiku-5-5.md) | $0.37 | $1.81 | $0.04 | $0.37 |
+| [Claude Sonnet 5.5](models/claude-sonnet-5-5.md) | $1.47 | $7.36 | $0.22 | $1.47 |
+| [Claude Opus 5.5](models/claude-opus-5-5.md) | $3.00 | $9.73 | $0.52 | $3.00 |
+| [DeepSeek v4.1 Flash Eco](models/deepseek-v4.1-flash-eco.md) | $0.04 | $0.43 | $0.01 | $0.04 |
+| [DeepSeek V4.1 Flash](models/deepseek-v4.1-flash.md) | $0.24 | $0.62 | $0.02 | $0.24 |
+| [GLM 5.3 Flash](models/glm-5.3-flash.md) | $0.08 | $0.25 | $0.03 | $0.08 |
+| [GLM 5.4](models/glm-5.4.md) | $0.40 | $1.48 | $0.07 | $0.40 |
+| [GLM 5.3](models/glm-5.3.md) | $1.01 | $3.17 | $0.19 | $1.01 |
+| [GPT-6.1 Terra](models/gpt-6.1-terra.md) | $0.50 | $2.48 | $0.09 | $0.50 |
+| [GPT-6.2 Sol](models/gpt-6.2-sol.md) | $1.00 | $4.99 | $0.07 | $1.00 |
+| [GPT-6.3 Astra](models/gpt-6.3-astra.md) | $2.18 | $5.24 | $0.20 | $2.18 |
+| [Grok 4.7](models/grok-4.7.md) | $0.42 | $0.90 | $0.17 | $0.42 |
+| [Kimi K3.1 Pro](models/kimi-k3.1-pro.md) | $2.48 | $11.84 | $0.44 | $2.48 |
 
 ## Image, video, and Studio rates
 
