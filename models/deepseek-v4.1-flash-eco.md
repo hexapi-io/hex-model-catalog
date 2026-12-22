@@ -1,4 +1,4 @@
-# DeepSeek v4.1 Flash Eco API on HEX
+# DeepSeek V4.1 Flash 1214 Eco API on HEX
 
 | Setting | Value |
 | --- | --- |

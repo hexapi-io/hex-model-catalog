@@ -2,6 +2,7 @@
 
 ## 2026-12-22
 
+- Added 14 standard text models and refreshed six display names. The [active catalog](MODEL-INDEX.md) now includes 28 standard and five Abliterated models. See [usage rates](PRICING.md) for pricing, including models with Free in their name.
 - Updated the [input and output prices](PRICING.md) for all 19 active text models. Cache read and write rates are unchanged.
 
 ## 2026-12-21

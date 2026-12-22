@@ -1,4 +1,4 @@
-# GPT-6.3 Astra API on HEX
+# GPT 6.3 Astra API on HEX
 
 | Setting | Value |
 | --- | --- |

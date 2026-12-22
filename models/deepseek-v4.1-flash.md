@@ -1,4 +1,4 @@
-# DeepSeek V4.1 Flash API on HEX
+# DeepSeek V4.1 Flash 1017 API on HEX
 
 | Setting | Value |
 | --- | --- |

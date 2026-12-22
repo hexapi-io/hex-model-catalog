@@ -1,6 +1,6 @@
 # Active HEX API models
 
-**19 models across 8 families** in this snapshot of the public HEX catalog.
+**33 models across 12 families** in this snapshot of the public HEX catalog.
 
 [Uncensored and abliterated models](UNCENSORED-MODELS.md) · [Live availability](https://hexapi.io/status) · [Live pricing](https://hexapi.io/pricing) · [JSON list](models.json)
 
@@ -8,7 +8,7 @@
 
 | Model page | API model ID | Variant |
 | --- | --- | --- |
-| [Amazon Ergo-1.0](models/ergo-1.0.md) | `ergo-1.0` | Standard |
+| [Amazon Ergo 1.0](models/ergo-1.0.md) | `ergo-1.0` | Standard |
 
 ## Claude
 
@@ -22,9 +22,12 @@
 
 | Model page | API model ID | Variant |
 | --- | --- | --- |
-| [DeepSeek V4.1 Flash](models/deepseek-v4.1-flash.md) | `deepseek-v4.1-flash` | Standard |
+| [DeepSeek V4.1 Flash 1017](models/deepseek-v4.1-flash.md) | `deepseek-v4.1-flash` | Standard |
+| [DeepSeek V4.1 Flash 1214](models/deepseek-v4.1-flash-1214.md) | `deepseek-v4.1-flash-1214` | Standard |
+| [DeepSeek V4.1 Flash 1214 Fast](models/deepseek-v4.1-flash-1214-fast.md) | `deepseek-v4.1-flash-1214-fast` | Standard |
 | [DeepSeek V4.1 Flash 1214 Abliterated](models/deepseek-v4.1-flash-abliterated.md) | `deepseek-v4.1-flash-abliterated` | Abliterated |
-| [DeepSeek v4.1 Flash Eco](models/deepseek-v4.1-flash-eco.md) | `deepseek-v4.1-flash-eco` | Standard |
+| [DeepSeek V4.1 Flash 1214 Eco](models/deepseek-v4.1-flash-eco.md) | `deepseek-v4.1-flash-eco` | Standard |
+| [DeepSeek V4.1 Flash 1017 Fast](models/deepseek-v4.1-flash-fast.md) | `deepseek-v4.1-flash-fast` | Standard |
 
 ## GLM
 
@@ -34,15 +37,18 @@
 | [GLM 5.3 Abliterated](models/glm-5.3-abliterated.md) | `glm-5.3-abliterated` | Abliterated |
 | [GLM 5.3 Flash](models/glm-5.3-flash.md) | `glm-5.3-flash` | Standard |
 | [GLM 5.3 Flash Abliterated](models/glm-5.3-flash-abliterated.md) | `glm-5.3-flash-abliterated` | Abliterated |
+| [GLM 5.3 Flash Free (PAYG)](models/glm-5.3-flash-free.md) | `glm-5.3-flash-free` | Standard |
 | [GLM 5.4](models/glm-5.4.md) | `glm-5.4` | Standard |
 
 ## GPT
 
 | Model page | API model ID | Variant |
 | --- | --- | --- |
-| [GPT-6.1 Terra](models/gpt-6.1-terra.md) | `gpt-6.1-terra` | Standard |
-| [GPT-6.2 Sol](models/gpt-6.2-sol.md) | `gpt-6.2-sol` | Standard |
-| [GPT-6.3 Astra](models/gpt-6.3-astra.md) | `gpt-6.3-astra` | Standard |
+| [GPT 6 Luna](models/gpt-6-luna.md) | `gpt-6-luna` | Standard |
+| [GPT 6 Luna Free (PAYG)](models/gpt-6-luna-free.md) | `gpt-6-luna-free` | Standard |
+| [GPT 6.1 Terra](models/gpt-6.1-terra.md) | `gpt-6.1-terra` | Standard |
+| [GPT 6.2 SOL](models/gpt-6.2-sol.md) | `gpt-6.2-sol` | Standard |
+| [GPT 6.3 Astra](models/gpt-6.3-astra.md) | `gpt-6.3-astra` | Standard |
 
 ## Grok
 
@@ -57,11 +63,39 @@
 | [Kimi K3.1 Pro](models/kimi-k3.1-pro.md) | `kimi-k3.1-pro` | Standard |
 | [Kimi K3.1 Pro Abliterated](models/kimi-k3.1-pro-abliterated.md) | `kimi-k3.1-pro-abliterated` | Abliterated |
 
+## Liquid
+
+| Model page | API model ID | Variant |
+| --- | --- | --- |
+| [Liquid LFM 3-1.7B](models/lfm3-1.7b.md) | `lfm3-1.7b` | Standard |
+
+## MiniMax
+
+| Model page | API model ID | Variant |
+| --- | --- | --- |
+| [MiniMax M3](models/minimax-m3.md) | `minimax-m3` | Standard |
+| [MiniMax M3.1 Flash Fast](models/minimax-m3.1-flash-fast.md) | `minimax-m3.1-flash-fast` | Standard |
+
+## Mistral
+
+| Model page | API model ID | Variant |
+| --- | --- | --- |
+| [Mistral 5 Nano](models/mistral-5-0-nano.md) | `mistral-5-0-nano` | Standard |
+| [Mistral Medium Free (PAYG)](models/mistral-medium-free.md) | `mistral-medium-free` | Standard |
+
 ## Qwen
 
 | Model page | API model ID | Variant |
 | --- | --- | --- |
+| [Qwen 3.8 Flash](models/qwen3.8-flash.md) | `qwen3.8-flash` | Standard |
+| [Qwen 4 35B](models/qwen4-35b.md) | `qwen4-35b` | Standard |
 | [Qwen 4 35B Abliterated](models/qwen4-35b-abliterated.md) | `qwen4-35b-abliterated` | Abliterated |
+
+## SubQ
+
+| Model page | API model ID | Variant |
+| --- | --- | --- |
+| [SubQ Savant 1.4](models/subq-savant-1.4.md) | `subq-savant-1.4` | Standard |
 
 [Catalog home](README.md) · [API formats](API-FORMATS.md) · [Model variants](JAILBREAK-AND-MODEL-VARIANTS.md)
 

@@ -110,6 +110,22 @@
     "context": 1000000,
     "output": 8192
   },
+  "deepseek-v4.1-flash-1214": {
+    "format": "chat",
+    "vision": true,
+    "tools": true,
+    "reasoning": true,
+    "context": 1000000,
+    "output": 8192
+  },
+  "deepseek-v4.1-flash-1214-fast": {
+    "format": "chat",
+    "vision": true,
+    "tools": true,
+    "reasoning": true,
+    "context": 1000000,
+    "output": 8192
+  },
   "deepseek-v4.1-flash-abliterated": {
     "format": "chat",
     "vision": true,
@@ -123,6 +139,14 @@
     "vision": true,
     "tools": true,
     "reasoning": false,
+    "context": 1000000,
+    "output": 8192
+  },
+  "deepseek-v4.1-flash-fast": {
+    "format": "chat",
+    "vision": true,
+    "tools": true,
+    "reasoning": true,
     "context": 1000000,
     "output": 8192
   },
@@ -197,6 +221,14 @@
     "context": 1000000,
     "output": 8192
   },
+  "glm-5.3-flash-free": {
+    "format": "chat",
+    "vision": true,
+    "tools": true,
+    "reasoning": true,
+    "context": 256000,
+    "output": 8192
+  },
   "glm-5.3-flash-uncensored": {
     "format": "chat",
     "vision": true,
@@ -244,6 +276,22 @@
     "context": 1000000,
     "output": 128000
   },
+  "gpt-6-luna": {
+    "format": "responses",
+    "vision": true,
+    "tools": true,
+    "reasoning": false,
+    "context": 1000000,
+    "output": 8192
+  },
+  "gpt-6-luna-free": {
+    "format": "responses",
+    "vision": true,
+    "tools": true,
+    "reasoning": false,
+    "context": 1000000,
+    "output": 8192
+  },
   "gpt-6.1-sol": {
     "format": "responses",
     "vision": true,
@@ -254,8 +302,10 @@
   },
   "gpt-6.1-terra": {
     "format": "responses",
-    "vision": false,
-    "context": 65536,
+    "vision": true,
+    "tools": true,
+    "reasoning": false,
+    "context": 1000000,
     "output": 8192
   },
   "gpt-6.2-astra": {
@@ -329,6 +379,54 @@
     "context": 1000000,
     "output": 8192
   },
+  "lfm3-1.7b": {
+    "format": "chat",
+    "vision": false,
+    "tools": true,
+    "reasoning": true,
+    "context": 262000,
+    "output": 8192
+  },
+  "minimax-m3": {
+    "format": "chat",
+    "vision": true,
+    "tools": true,
+    "reasoning": true,
+    "context": 1000000,
+    "output": 8192
+  },
+  "minimax-m3.1-flash-fast": {
+    "format": "chat",
+    "vision": true,
+    "tools": true,
+    "reasoning": true,
+    "context": 1000000,
+    "output": 8192
+  },
+  "mistral-5-0-nano": {
+    "format": "chat",
+    "vision": true,
+    "tools": true,
+    "reasoning": true,
+    "context": 1000000,
+    "output": 8192
+  },
+  "mistral-medium-free": {
+    "format": "chat",
+    "vision": true,
+    "tools": true,
+    "reasoning": true,
+    "context": 256000,
+    "output": 8192
+  },
+  "qwen3.8-flash": {
+    "format": "chat",
+    "vision": true,
+    "tools": false,
+    "reasoning": true,
+    "context": 1000000,
+    "output": 8192
+  },
   "qwen3.8-max": {
     "format": "chat",
     "vision": true,
@@ -342,6 +440,14 @@
     "vision": true,
     "tools": true,
     "reasoning": false,
+    "context": 1000000,
+    "output": 8192
+  },
+  "qwen4-35b": {
+    "format": "chat",
+    "vision": true,
+    "tools": true,
+    "reasoning": true,
     "context": 1000000,
     "output": 8192
   },
@@ -360,5 +466,13 @@
     "reasoning": false,
     "context": 1000000,
     "output": 128000
+  },
+  "subq-savant-1.4": {
+    "format": "chat",
+    "vision": true,
+    "tools": false,
+    "reasoning": false,
+    "context": 1000000,
+    "output": 8192
   }
 }

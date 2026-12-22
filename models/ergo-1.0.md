@@ -1,4 +1,4 @@
-# Amazon Ergo-1.0 API on HEX
+# Amazon Ergo 1.0 API on HEX
 
 | Setting | Value |
 | --- | --- |

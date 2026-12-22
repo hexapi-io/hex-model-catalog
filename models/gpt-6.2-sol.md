@@ -1,4 +1,4 @@
-# GPT-6.2 Sol API on HEX
+# GPT 6.2 SOL API on HEX
 
 | Setting | Value |
 | --- | --- |
